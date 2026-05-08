@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.calculadora{
+    width: 500px;
+    height: 800px;
+    background-color: #C2C2C2;
+    display: grid;
+    padding: .3125rem;
+    border: 1px solid #000000;
+    grid-template-columns:repeat(1, 50vh); /* aca dice como se distribuye la pantalla en columnas*/
+    grid-template-rows: repeat(2, 20vh); /* aca dice como se distribuye la pantalla en filas*/
+    grid-template-areas: 
+    "pantalla"
+    "botones"
+    ; /* aca dice como se distribuye la pantalla en areas*/
+}
+
+.pantalla{
+    text-align: center;
+    font-size: larger;
+    background-color: #4B664D;
+    grid-area: pantalla;
+}
+
+.botones{
+    
+    grid-area: botones;
+    display: grid;
+    width: 100%;
+    height: 100vh;
+    grid-template-columns:repeat(4, 6.25rem); /* aca dice como se distribuye la pantalla en columnas*/
+    grid-template-rows: repeat(6, 6.25rem); /* aca dice como se distribuye la pantalla en filas*/
+    grid-template-areas:  /* aca dice como se distribuye la pantalla en areas*/
+    "div1 div2 div3 div4"
+    "div5 div6 div7 div8"
+    "div9 div10 div11 div12"
+    "div13 div14 div15 div16"
+    "div17 div18 div19 div20"
+    "div21 div22 div23 div24"
+    ;
+}
+.botones .div1{ /* aca dice "llamado grid .llamado div1*/
+    background-color:#828282;
+    grid-area: div1; /* nombre asignado para la distribucion de mas arriba*/
+}
+.botones .div2{
+    background-color:#828282;
+    grid-area: div2;
+}
+.botones .div3{
+    background-color:#828282;
+    grid-area: div3;
+}
+.botones .div4{
+    background-color:#828282;
+    grid-area: div4;
+}
+.botones .div5{
+    background-color:#828282;
+    grid-area: div5;
+}
+.botones .div6{
+    background-color:#828282;
+    grid-area: div6;
+}
+.botones .div7{ /* aca dice "llamado grid .llamado div1*/
+    background-color:#828282;
+    grid-area: div7; /* nombre asignado para la distribucion de mas arriba*/
+}
+.botones .div8{
+    background-color:#828282;
+    grid-area: div8;
+}
+.botones .div9{
+    background-color:#828282;
+    grid-area: div9;
+}
+.botones .div10{
+    background-color:#828282;
+    grid-area: div10;
+}
+.botones .div11{
+    background-color:#828282;
+    grid-area: div11;
+}
+.botones .div12{
+    background-color:#828282;
+    grid-area: div12;
+}
+.botones .div13{ /* aca dice "llamado grid .llamado div1*/
+    background-color:#828282;
+    grid-area: div13; /* nombre asignado para la distribucion de mas arriba*/
+}
+.botones .div14{
+    background-color:#828282;
+    grid-area: div14;
+}
+.botones .div15{
+    background-color:#828282;
+    grid-area: div15;
+}
+.botones .div16{
+    background-color:#828282;
+    grid-area: div16;
+}
+.botones .div17{
+    background-color:#828282;
+    grid-area: div17;
+}
+.botones .div18{
+    background-color:#828282;
+    grid-area: div18;
+}
+.botones .div19{ /* aca dice "llamado grid .llamado div1*/
+    background-color:#828282;
+    grid-area: div19; /* nombre asignado para la distribucion de mas arriba*/
+}
+.botones .div20{
+    background-color:#828282;
+    grid-area: div20;
+}
+.botones .div21{
+    background-color:#828282;
+    grid-area: div21;
+}
+.botones .div22{
+    background-color:#828282;
+    grid-area: div22;
+}
+.botones .div23{
+    background-color:#828282;
+    grid-area: div23;
+}
+.botones .div24{
+    background-color:#828282;
+    grid-area: div24;
+}
+
+.boton{
+    border: 3px solid black;
+    font-size: 1.875rem;
+    text-align: center;
+    margin: .9375rem;
+}
+
+
+
+.grid{
+    display: grid;
+    
+    
+    
+    
+    column-gap: 1.25rem; /* esto asigna un gap entre todas las columnas*/
+    row-gap: .3125rem; /* esto asigna un gap entre todas las filas*/
+    justify-content: center; /*movimiento horizontal*/
+    align-content: center; /*movimiento vertical*/
+}
